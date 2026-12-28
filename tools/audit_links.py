@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Zero-dependency accessibility, link-hygiene, and Devanagari Unicode auditor."""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+import urllib.error
+import urllib.request
+from collections import Counter
+from pathlib import Path
+
+MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+BARE_URL_RE = re.compile(r"(?<!\]\()(?<!<)(https?://[^\s)>]+)")
+DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
+
+
+def normalize_url(url: str) -> str:
+    return url.rstrip("/").lower()
+
+
+def check_url_live(url: str, timeout: float = 8.0) -> tuple[bool, str]:
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; AwesomeSanskritAccessibilityBot/1.0)"}
+    for method in ("HEAD", "GET"):
+        req = urllib.request.Request(url, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                code = getattr(resp, "status", 200)
+                if 200 <= code < 400:
+                    return True, f"HTTP {code}"
+                return False, f"HTTP {code}"
+        except urllib.error.HTTPError as exc:
+            if method == "HEAD" and exc.code in (403, 405):
+                continue
+            return False, f"HTTP {exc.code}"
+        except Exception as exc:  # noqa: BLE001
+            if method == "HEAD":
+                continue
+            return False, f"{type(exc).__name__}: {exc}"
+    return False, "Unreachable"
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Audit README.md for accessibility and script preservation.")
+    parser.add_argument("readme", nargs="?", default="README.md", help="Path to Markdown file (default: README.md)")
+    parser.add_argument("--strict", action="store_true", help="Exit non-zero if bare URLs, duplicates, or HTTP links exist")
+    parser.add_argument("--check-network", action="store_true", help="Verify live HTTP status of all unique URLs")
+    args = parser.parse_args()
+
+    path = Path(args.readme)
+    if not path.is_file():
+        print(f"ERROR: File not found: {path}", file=sys.stderr)
+        return 2
+
+    text = path.read_text(encoding="utf-8")
+    lines = text.splitlines()
+
+    # 1. Devanagari script presence check (U+0900..U+097F)
+    devanagari_chars = DEVANAGARI_RE.findall(text)
+
+    # 2. Extract Markdown links vs. bare URLs
+    md_links: list[tuple[int, str, str]] = []
+    bare_urls: list[tuple[int, str]] = []
+    all_urls: list[str] = []
+
+    for lineno, line in enumerate(lines, start=1):
+        for match in MD_LINK_RE.finditer(line):
+            anchor, url = match.group(1).strip(), match.group(2).strip()
+            md_links.append((lineno, anchor, url))
+            all_urls.append(url)
+
+        scrubbed = MD_LINK_RE.sub("", line)
+        for match in BARE_URL_RE.finditer(scrubbed):
+            url = match.group(1).strip()
+            bare_urls.append((lineno, url))
+            all_urls.append(url)
+
+    # 3. Check duplicates & insecure HTTP
+    normalized_counts = Counter(normalize_url(u) for u in all_urls)
+    duplicates = {u: c for u, c in normalized_counts.items() if c > 1}
+    insecure_http = [u for u in dict.fromkeys(all_urls) if u.startswith("http://")]
+
+    # 4. Report
+    print(f"=== Accessibility & Script Audit: {path} ===")
+    print(f"Devanagari characters (U+0900-U+097F): {len(devanagari_chars)}")
+    print(f"Descriptive Markdown links:           {len(md_links)}")
+    print(f"Bare URLs (screen-reader barrier):    {len(bare_urls)}")
+    print(f"Duplicate URLs:                       {len(duplicates)}")
+    print(f"Insecure http:// URLs:                {len(insecure_http)}")
+
+    if not devanagari_chars:
+        print("\n[FAIL] No Devanagari Unicode characters found! Possible script attrition.")
+        return 1
+
+    if bare_urls:
+        print("\n[WARN] Bare URLs (replace with descriptive [Title](URL) links):")
+        for lineno, url in bare_urls[:25]:
+            print(f"  Line {lineno}: {url}")
+        if len(bare_urls) > 25:
+            print(f"  ... and {len(bare_urls) - 25} more.")
+
+    if duplicates:
+        print("\n[WARN] Duplicate URLs:")
+        for url, count in sorted(duplicates.items()):
+            print(f"  ({count}x) {url}")
+
+    if insecure_http:
+        print("\n[WARN] Insecure http:// URLs (upgrade to https:// or archive):")
+        for url in insecure_http:
+            print(f"  {url}")
+
+    dead_links: list[tuple[str, str]] = []
+    if args.check_network:
+        unique_urls = list(dict.fromkeys(all_urls))
+        print(f"\nChecking live reachability for {len(unique_urls)} unique URLs...")
+        for url in unique_urls:
+            ok, detail = check_url_live(url)
+            if not ok:
+                dead_links.append((url, detail))
+                print(f"  [DEAD] {url} -> {detail}")
+
+    if args.strict and (bare_urls or duplicates or insecure_http or dead_links):
+        print("\n[FAIL] Strict accessibility gate failed.")
+        return 1
+
+    print("\n[OK] Audit completed.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
