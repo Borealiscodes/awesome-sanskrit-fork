@@ -1,3 +1,21 @@
+> ## 🔬 Accessible & Script-Preserving Research Fork (`Borealiscodes/awesome-sanskrit-fork`)
+>
+> **Maintainer:** Borealis Serenity Hedling ([`@Borealiscodes`](https://github.com) • ORCID: `0009-0004-7968-5707`)  
+> **Upstream Repository:** [`codefordharma/awesome-sanskrit`](https://github.com)  
+> **Roadmap & Audit Spec:** [`ACCESSIBILITY_ROADMAP.md`](./ACCESSIBILITY_ROADMAP.md)  
+>
+> ### Purpose of This Fork
+> This research fork adapts the upstream community directory into a **screen-reader-friendly, script-transparent, and offline-verifiable index** for Sanskrit and South Asian writing systems. Rather than treating Sanskrit, Devanagari (देवनागरी), regional historical scripts, and Latin IAST as interchangeable strings, this fork upgrades the directory with concrete technical and editorial accessibility standards:
+>
+> * **Screen-Reader Usability (`WCAG 2.2 AA/AAA`):** Replacing raw bare URLs (`https://...`) with descriptive `[Resource Name](URL)` links and short summaries so assistive technologies announce meaningful titles rather than reading URLs character-by-character.
+> * **Script & Format Tagging:** Explicitly labeling resources by script and modality—`[Devanagari]`, `[Multi-Script]` (Śāradā, Grantha, Bengali–Assamese, Malayalam, Telugu, Kannada), `[IAST]`, `[Audio]`, and `[FOSS / Offline]`—so learners know what encoding and tools to expect before clicking.
+> * **Zero-Tofu Font & Encoding Guidance:** Documenting open-source complex-script font setups (`Noto Sans Devanagari`, `Noto Serif Grantha`) so readers on Linux, Android, and constrained ARM64 edge devices do not encounter missing-glyph "tofu" boxes (`□`).
+> * **Structural Navigation:** Adding a top-level Table of Contents with jump links and grouping long lists (such as the 60+ educational institutes) by region so keyboard and screen-reader users can navigate efficiently.
+> * **Automated CI Link & Script Hygiene (`tools/audit_links.py`):** Running zero-dependency Python checks in GitHub Actions to detect bare URLs, duplicate entries, insecure `http://` links, dead domains, and accidental deletion of Devanagari (`U+0900–U+097F`) Unicode characters.
+
+---
+
+
 # awesome-sanskrit
 A curated list of anything and everything related to Sanskrit in one place.
 
