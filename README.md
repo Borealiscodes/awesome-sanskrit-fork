@@ -15,16 +15,280 @@
 
 ---
 
-## 🌐 Websites, Dictionaries & Digital Archives
 
-* [LearnSanskrit.org](https://learnsanskrit.org "LearnSanskrit.org") — Beginner-to-advanced Sanskrit grammar guides (*vyākaraṇa-praveśaḥ*), word-by-word text analysis (Ambuda), and script conversion tools (`Sanscript`) `[Devanagari | Multi-Script | IAST | CC-BY-4.0]`.
-* [Sanskrit Documents Collection](https://sanskritdocuments.org/ "Sanskrit Documents Collection") — Volunteer-maintained digital library of classical texts, *stotras*, dictionaries, and learning tools with a multi-script switcher `[Devanagari | Bangla | Gujarati | Gurmukhi | Kannada | Malayalam | Odia | Tamil | Telugu | IAST]`.
-* [Central Sanskrit University (New Delhi)](https://www.sanskrit.nic.in/ "Central Sanskrit University") — Official portal for India's multi-campus Sanskrit university, featuring e-journals (*Sanskrit Vimarsah*), distance learning, and digital archives `[Devanagari | Hindi | English]`.
-* [Gita Supersite (IIT Kanpur)](https://www.gitasupersite.iitk.ac.in/srimad?language=dv&field_chapter_value=1&field_nsutra_value=1 "Gita Supersite IIT Kanpur") — Verse-by-verse *Śrīmad Bhagavad Gītā* with classical commentaries, multi-script display, and audio recitation `[Devanagari | Multi-Script | IAST | Audio]`.
-* [Cologne Digital Sanskrit Dictionaries](https://www.sanskrit-lexicon.uni-koeln.de/ "Cologne Digital Sanskrit Dictionaries") — Searchable scholarly lexicons (Monier-Williams, Apte, Böhtlingk, and others) hosted by the University of Cologne `[Devanagari | IAST | FOSS]`.
-* [Sree Sankaracharya University of Sanskrit (Kalady)](https://ssus.ac.in/ "Sree Sankaracharya University of Sanskrit") — Academic departments, digital library resources, and Sanskrit research programmes in Kerala `[Devanagari | Malayalam | English]`.
-* [Gaiea Sanskrit](https://www.gaieasanskrit.com/ "Gaiea Sanskrit") — Vocal pronunciation resources, chanted verses, workshops, and musical Sanskrit learning materials `[Devanagari | IAST | Audio]`.
-* [Sanskriti School (New Delhi)](https://www.sanskritischool.edu.in/ "Sanskriti School") — K–12 educational institution in New Delhi `[English]`.
+# ॐ Awesome Sanskrit (`संस्कृतम्`)
+
+[![Accessibility & Script Audit](https://github.com)](https://github.com)
+
+> **A curated, screen-reader-accessible directory of Sanskrit (`संस्कृतम्`) learning portals, classical texts, dictionaries, academic institutions, and open-source (`FOSS`) tools.**
+
+---
+
+## 1. The Nature of Sanskrit & Its Three Classical Pathways
+
+**Sanskrit (`संस्कृतम्`, *Saṃskṛtam* — "refined, perfected")** is a language with a continuous literary, scientific, and philosophical tradition spanning over three millennia. Codified in Pāṇini's *Aṣṭādhyāyī* (`अष्टाध्यायी`), its root-based (*dhātu*) morphology and phonetic precision make it both a living medium of recitation and a foundational subject in computational linguistics.
+
+Across its core literature—most notably the *Bhagavad Gītā* (`भगवद्गीता`)—Sanskrit texts frame human inquiry around three interconnected yogic disciplines (*trimārga*):
+
+* **Karma Yoga (`कर्मयोगः` — Path of Selfless Action):** Grounded in *Itihāsa* (the *Mahābhārata* and *Rāmāyaṇa*) and *Dharmaśāstra*, this tradition emphasizes disciplined duty, ethical conduct (*dharma*), and action without attachment to outcomes.
+* **Bhakti Yoga (`भक्तियोगः` — Path of Devotion & Recitation):** Expressed through *Stotras* (`स्तोत्राणि`), *Purāṇas*, and classical *Kāvya*, this pathway centers on vocal meter (*chandas*), musical intonation, and devotional immersion—making **Audio & Recitation** resources essential for learners.
+* **Jñāna Yoga (`ज्ञानयोगः` — Path of Knowledge & Inquiry):** Embodied in the *Upaniṣads*, *Brahmasūtras*, and *Darśana* (philosophical systems), this tradition relies on analytical precision, grammatical mastery (*Vyākaraṇa*), and contemplative self-inquiry.
+
+### Accessibility & Script Key
+Every resource in this guide is tagged with its script and format support:
+* `[Devanagari]` — Native Devanagari script (`देवनागरी`)
+* `[IAST]` — International Alphabet of Sanskrit Transliteration
+* `[Multi-Script]` — Dynamic conversion across Indic scripts (Grantha, Telugu, Tamil, Kannada, Bengali, etc.)
+* `[Audio]` — Recitation, pronunciation guides, or spoken Sanskrit
+* `[FOSS]` — Free and open-source software, datasets, or offline tools
+
+---
+
+## Table of Contents
+* [1. The Nature of Sanskrit & Its Three Classical Pathways](#1-the-nature-of-sanskrit--its-three-classical-pathways)
+* [2. Websites, Dictionaries & Digital Archives](#2-websites-dictionaries--digital-archives) 
+* [3. Classical Texts & Books](#3-classical-texts--books) 
+* [4. Structured Courses & Spoken Sanskrit](#4-structured-courses--spoken-sanskrit) 
+* [5. Scholars, Educators & Communities](#5-scholars-educators--communities) 
+* [6. Universities & Research Institutes (By Region)](#6-universities--research-institutes-by-region) 
+* [7. Open-Source Projects & Computational Tools (`FOSS`)](#7-open-source-projects--computational-tools-foss) 
+* [8. Complex-Script Font & Offline Setup](#8-complex-script-font--offline-setup) 
+
+---
+
+## 2. Websites, Dictionaries & Digital Archives
+
+### Core Learning Portals & Grammar Guides
+* [LearnSanskrit.org](https://learnsanskrit.org) — Comprehensive Sanskrit lessons, vocabulary, and reference tools for all levels. `[Devanagari]` `[IAST]`
+* [LearnSanskrit.org — Complete Grammar Guide](https://www.learnsanskrit.org/guide/) — Structured walkthrough of Sanskrit phonology, sandhi, verb conjugation, and nominal declension. `[Devanagari]` `[IAST]`
+* [LearnSanskrit.cc](https://www.learnsanskrit.cc/) — Bite-sized online Sanskrit lessons, grammar notes, and beginner exercises. `[Devanagari]` `[IAST]`
+* [Samskrit Tutorial](https://www.samskrittutorial.in/) — Interactive CBSE/NCERT-aligned Sanskrit textbooks, video lessons, and audio pronunciation guides. `[Devanagari]` `[Audio]`
+* [Omniglot — Sanskrit Writing System & Pronunciation](https://omniglot.com/writing/sanskrit.htm) — Overview of Devanagari script mechanics, phonology, and sample texts with audio. `[Devanagari]` `[IAST]` `[Audio]`
+* [IIT Kanpur CCE Sanskrit Course](https://www.iitk.ac.in/cce/courses/21-22/sanskrit/) — `[⚠ 404 — Needs Archive/Replacement]` Historical Continuing Education course page from IIT Kanpur.
+* *See also:* [Learn Sanskrit Online](#4-structured-courses--spoken-sanskrit) and [Samskrita Bharati](#4-structured-courses--spoken-sanskrit) under Structured Courses.
+
+### Dictionaries, Lexicons & Morphological Analyzers
+* [Cologne Digital Sanskrit Dictionaries](https://www.sanskrit-lexicon.uni-koeln.de/) — Scholarly lexicon portal hosting Monier-Williams, Apte, Böhtlingk, and 30+ searchable Sanskrit dictionaries. `[Devanagari]` `[IAST]`
+* [Sanskrit Dictionary](https://www.sanskritdictionary.com/) — `[⚠ Manual Check]` Bidirectional Sanskrit-English lookup supporting Devanagari, IAST, and Harvard-Kyoto input. `[Devanagari]` `[IAST]`
+* [INRIA Sanskrit Heritage Platform](https://sanskrit.inria.fr/) — Computational linguistics suite offering a Sanskrit morphological reader, sandhi splitter, lemmatizer, and dictionary. `[Devanagari]` `[IAST]` `[FOSS]`
+* [INRIA Sanskrit Heritage Portal (Legacy Subpage)](https://sanskrit.inria.fr/portal.html) — `[⚠ 500 Server Error — Use main INRIA platform above]` Direct link to the legacy portal frame.
+* [Online Translation Pro — Sanskrit to English](https://www.onlinetranslationpro.com/sanskrit-to-english-translation) — Web-based machine translation utility for quick Sanskrit-to-English drafting. `[Devanagari]`
+
+### Digital Text Archives & Scriptural Portals
+* [Sanskrit Documents Collection](https://sanskritdocuments.org/) — `[⚠ Manual Check]` Volunteer-maintained repository of thousands of stotras, Vedic texts, Upaniṣads, and subhāṣitas with dynamic script switching. `[Multi-Script]` `[Devanagari]` `[IAST]`
+* [Vālmīki Rāmāyaṇa Mirror (Sanskrit Documents)](https://sanskritdocuments.org/mirrors/ramayana/valmiki.htm) — `[⚠ Manual Check]` Complete *śloka*-by-*śloka* edition of Vālmīki's *Rāmāyaṇa* with grammatical parsing and English translation. `[Devanagari]` `[IAST]`
+* [IITK Śrīmad Bhagavad Gītā Supersite (Chapter 1, Verse 1)](https://www.gitasupersite.iitk.ac.in/srimad?language=dv&field_chapter_value=1&field_nsutra_value=1) — Interactive verse-by-verse *Bhagavad Gītā* portal with classical commentaries (*bhāṣyas*), multi-script text, and audio chanting. `[Multi-Script]` `[Devanagari]` `[Audio]`
+* [ePustakalay — Free Sanskrit Books & PDFs](https://epustakalay.com/sanskrit-books/) — Downloadable digital library of classical Sanskrit literature, commentaries, and grammar manuals. `[Devanagari]`
+* [Sanskrit Web — Yajurveda & Vedic Recensions](https://sanskritweb.net) — `[⚠ Verify HTTPS]` Digitized *Yajurveda* texts, *padapāṭha* editions, and scholarly research files. `[Devanagari]` `[IAST]`
+* [Hindu Website — Sanskrit Links Directory](https://www.hinduwebsite.com/general/sanskrit_links.asp) — Curated index of Sanskrit scripture translations, glossaries, and introductory study resources. `[IAST]`
+* [Sanskrit & Indology Websites Directory (`samskrutam.com`)](http://sanskrit.samskrutam.com/en.sanskrit-indology-directory-websites.ashx) — `[⚠ Timed Out — Needs Archive/Removal]` Legacy directory of Sanskrit and Indology portals.
+* [Samskrutam.com Main Portal](http://sanskrit.samskrutam.com/en.MainPage.ashx) — `[⚠ Timed Out — Needs Archive/Removal]` Legacy Sanskrit learning and community hub.
+
+### Keyboards, Fonts & Cultural Guides
+* [Lexilogos Devanagari & Sanskrit Keyboard](https://www.lexilogos.com/keyboard/sanskrit_devanagari.htm) — Browser-based virtual keyboard for typing Devanagari and IAST diacritics without OS layout setup. `[Devanagari]` `[IAST]`
+* [Font Meme — Sanskrit Calligraphy & Fonts](https://fontmeme.com/sanskrit/) — `[⚠ Manual Check]` Preview generator and download catalog for Devanagari and Sanskrit-style typefaces. `[Devanagari]`
+* [Gaiea Sanskrit](https://www.gaieasanskrit.com/) — Musical Sanskrit renditions, mantra pronunciation workshops, and guided vocal courses. `[Devanagari]` `[IAST]` `[Audio]`
+* [Yoga Journal — 40 Common Sanskrit Words for Yogis](https://www.yogajournal.com/yoga-101/sanskrit/40-common-sanskrit-words-for-yogis/) — Accessible pronunciation and meaning guide for foundational yoga terminology. `[IAST]`
+
+### National Sanskrit Universities & Research Portals
+* [Central Sanskrit University (`संस्कृतम्`)](https://www.sanskrit.nic.in/) — India's premier multi-campus central university for Sanskrit education, distance learning (*Mukta Swadhyaya Peetham*), and publications. `[Devanagari]`
+* [Central Sanskrit University — Projects & Schemes Portal](https://sanskrit.nic.in/project.php) — Official portal for Sanskrit promotion schemes, grants, and digital preservation projects. `[Devanagari]`
+* [National Sanskrit University, Tirupati](https://nsktu.ac.in/) — Central university specializing in traditional *śāstras*, Āgamas, and modern Sanskrit pedagogy. `[Devanagari]`
+* [Shri Jagannath Sanskrit University, Puri](https://sjsv.nic.in/) — State university in Odisha dedicated to classical Sanskrit literature, Vedic studies, and traditional *śāstras*. `[Devanagari]`
+* [Sree Sankaracharya University of Sanskrit, Kalady](https://ssus.ac.in/) — Multi-campus state university in Kerala offering undergraduate through doctoral programs in Sanskrit and Indology. `[Devanagari]`
+* [Sri Aurobindo International Institute of Educational Research (SAIIER — Auroville)](https://sri.auroville.org/) — Educational research initiative supporting Sanskrit and Indian cultural studies in Auroville.
+* [Sanskriti School, New Delhi](https://www.sanskritischool.edu.in/) — K–12 educational institution portal.
+
+---
+
+## 3. Classical Texts & Books
+
+### Karma Yoga (`कर्मयोगः` — Epics, Dharma & Statecraft)
+* [The Bhagavad Gītā (Shri Purohit Swami Translation — HolyBooks PDF)](https://www.holybooks.com/wp-content/uploads/The-Bhagavad-Gita-Translation-by-Shri-Purohit-Swami.pdf) — `[⚠ Manual Check]` Classic English translation of all 18 chapters of the *Bhagavad Gītā*.
+* [The Mahābhārata (All Volumes in 12 PDF Files — HolyBooks)](https://www.holybooks.com/mahabharata-all-volumes-in-12-pdf-files/) — Complete multi-volume PDF edition of Vyāsa's *Mahābhārata*.
+* [The Rāmāyaṇa (Full PDF Book — HolyBooks)](https://www.holybooks.com/ramayana-full-pdf-book/) — Complete English PDF edition of Vālmīki's *Rāmāyaṇa*.
+* [The Manusmṛti (Hindi & English — HolyBooks)](https://www.holybooks.com/manusmriti-hindi-english/) — Bilingual Hindi and English edition of the *Mānava Dharmaśāstra* (`मनुस्मृतिः`). `[Devanagari]`
+* [The Arthaśāstra (HolyBooks)](https://www.holybooks.com/the-arthashastra/) — Kauṭilya's classical treatise on governance, economics, and statecraft (`अर्थशास्त्रम्`).
+
+### Bhakti Yoga (`भक्तियोगः` — Vedas & Purāṇas)
+* [The Vedas — Ṛgveda Edition (HolyBooks)](https://www.holybooks.com/rig-veda/) — Complete English translation of the *Ṛgveda Saṃhitā* (`ऋग्वेदः`).
+* [The Purāṇas (HolyBooks)](https://www.holybooks.com/the-puranas/) — Overview and downloadable translations of the classical *Purāṇa* literature (`पुराणानि`).
+
+### Jñāna Yoga (`ज्ञानयोगः` — Upaniṣads, Yoga & Tantra)
+* [The Upaniṣads (HolyBooks)](https://www.holybooks.com/the-upanishads-2/) — Core Vedāntic dialogues exploring *Brahman* and *Ātman* (`उपनिषदः`).
+* [The Yoga Sūtras of Patañjali (HolyBooks PDF)](https://www.holybooks.com/wp-content/uploads/Yoga-Sutras-of-Patanjali.pdf) — `[⚠ Manual Check]` Foundational aphorisms of classical yoga philosophy and meditation (`योगसूत्रम्`).
+* [The Tantras (HolyBooks)](https://www.holybooks.com/the-tantras/) — Introductory texts and translations from the *Tantra* and *Āgama* traditions (`तन्त्रम्`).
+
+### Textbooks, Academic Courses & Book Search
+* [NCERT Sanskrit Textbooks (`रुचिरा`, `शेमुषी`, `भास्वती`)](https://ncert.nic.in/textbook.php) — `[⚠ Manual Check]` Official free PDF Sanskrit textbooks from India's National Council of Educational Research and Training (Classes 6–12). `[Devanagari]`
+* [Coursera — Sanskrit for Beginners Courses](https://www.coursera.org/search?query=Sanskrit%20for%20Beginners&=) — Search index of university-backed introductory Sanskrit courses and specializations.
+* [Google Books — Sanskrit Literature & Reference Catalog](https://www.google.com/search?tbm=bks&q=sanskrit) — Searchable index of digitized Sanskrit grammars, dictionaries, and scholarly editions.
+
+---
+
+## 4. Structured Courses & Spoken Sanskrit
+
+* [Sanskrit Studies (Vyaas Houston / American Sanskrit Institute)](https://sanskritstudies.org) — Immersion workshops, *Bhagavad Gītā* recitation programs, and Devanagari pronunciation training. `[Devanagari]` `[IAST]` `[Audio]`
+* [Learn Sanskrit Online](https://learnsanskritonline.com) — Self-paced beginner-to-intermediate Sanskrit lessons covering conversational phrases, grammar, and script reading. `[Devanagari]` `[IAST]`
+* [Samskrita Bharati (`संस्कृतभारती`)](https://samskritabharati.in) — Global movement teaching conversational *Spoken Sanskrit* (*Sambhāṣaṇa Śibiram*) through immersion camps, correspondence courses, and publications. `[Devanagari]` `[Audio]`
+* [Chinmaya International Foundation (CIF) — Sanskrit & Vedānta Courses](https://chinfo.org) — Home-study and online foundation courses in Sanskrit grammar, *Bhagavad Gītā*, and *Upaniṣads*. `[Devanagari]` `[IAST]`
+* [Sanskrit Video Lessons Channel (YouTube)](https://youtube.com) — Video lecture series covering introductory Sanskrit grammar, pronunciation, and classical verse reading. `[Devanagari]` `[Audio]`
+* [University of Chicago — Department of South Asian Languages and Civilizations (SALC)](https://uchicago.edu) — `[⚠ 404 — Needs Archive/Replacement]` Academic Sanskrit program overview from the University of Chicago.
+* *See also:* [Central Sanskrit University (`संस्कृतम्`)](#national-sanskrit-universities--research-portals) for degree and distance-learning (*Mukta Swadhyaya Peetham*) programs.
+
+---
+
+## 5. Scholars, Educators & Open-Source Contributors
+
+### Authors & Educators
+* [Dr. David Frawley (Pandit Vamadeva Shastri)](https://twitter.com) — Vedic scholar and author writing on Vedic literature, *Āyurveda*, and classical Sanskrit traditions.
+
+### Computational Linguistics & Open-Source Maintainers (`FOSS`)
+* [Oliver Hellwig (`OliverHellwig/sanskrit`)](https://github.com) — Digital Corpus of Sanskrit (`DCS`), dependency treebanks, and computational philology datasets. `[IAST]` `[FOSS]`
+* [Sanskrit Programmers (`sanskrit/sanskrit`)](https://github.com) — Collaborative repository of Sanskrit digital libraries, structured text corpora, and parsing utilities. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Shreevatsa R (`shreevatsa/sanskrit`)](https://github.com) — Open-source scripts and utilities for Sanskrit text processing, meter (*chandas*) analysis, and transliteration. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Karthik Madathil (`kmadathil/sanskrit_parser`)](https://github.com) — Python morphological analyzer, sandhi splitter, and lexical parser for Sanskrit. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Indic-Dict (`indic-dict/stardict-sanskrit`)](https://github.com) — Offline StarDict-formatted Sanskrit dictionaries (Monier-Williams, Apte, Vācaspatyam, Śabdakalpadruma) for desktop and mobile readers. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Gaurav Arora (`goru001/nlp-for-sanskrit`)](https://github.com) — Natural Language Processing (`NLP`) models, tokenizers, and language-modeling notebooks for Sanskrit. `[Devanagari]` `[FOSS]`
+* [Prashant Tripathi (`ptprashanttripathi`)](https://github.com) — Open-source contributor maintaining Indian language and Sanskrit developer tools. `[FOSS]`
+
+---
+
+## 6. Universities & Research Institutes (By Region)
+
+> **Upstream Continuity Note:** This institutional directory is preserved from the original upstream `awesome-sanskrit` repository (last updated ~3 years ago). Several legacy Indian university names listed below have since been unified or renamed by Acts of Parliament—most notably **Rashtriya Sanskrit Sansthan** (now [Central Sanskrit University](https://sanskrit.nic.in)) and **Rashtriya Sanskrit Vidyapeetha, Tirupati** (now [National Sanskrit University](https://nsktu.ac.in)). Both historical and updated institutional titles are noted below for clarity.
+
+These institutions offer structured degree programs (B.A. / *Śāstrī*, M.A. / *Ācārya*, and Ph.D. / *Vidyāvāridhi*) across classical Sanskrit disciplines—including **Vedas (`वेदः`)**, **Vyākaraṇa (`व्याकरणम्` — Grammar)**, **Mīmāṃsā (`मीमांसा`)**, **Nyāya (`न्यायः` — Logic)**, and **Jyotiṣa (`ज्योतिषम्`)**—alongside regional *gurukulas* across India and international centers.
+
+<details>
+<summary><strong>North India (Delhi, Uttar Pradesh, Uttarakhand, Haryana & Bihar) — 11 Institutions</strong></summary>
+
+* **Central Sanskrit University (formerly Rashtriya Sanskrit Sansthan)** — New Delhi *(Headquarters)*
+* **Shri Lal Bahadur Shastri National Sanskrit University (formerly Shri Lal Bahadur Shastri Rashtriya Sanskrit Vidyapeetha)** — New Delhi
+* **Indian Institute of Technology (IIT) Delhi — Department of Sanskrit Studies** — New Delhi
+* **Vishwa Adhyayan Kendra** — New Delhi
+* **Banaras Hindu University (BHU)** — Varanasi, Uttar Pradesh
+* **Sampurnanand Sanskrit University** — Varanasi, Uttar Pradesh
+* **International Sanskrit Research Academy** — Varanasi, Uttar Pradesh
+* **Gurukula Kangri Vishwavidyalaya** — Haridwar, Uttarakhand
+* **Maharishi Markandeshwar University** — Ambala, Haryana
+* **Maharshi Valmiki Sanskrit University** — Kaithal, Haryana *(listed as Bihar in upstream snapshot)*
+
+</details>
+
+<details>
+<summary><strong>South India (Kerala, Tamil Nadu, Karnataka & Andhra Pradesh) — 23 Institutions</strong></summary>
+
+* **Sree Sankaracharya University of Sanskrit** — Kalady, Kerala
+* **Chinmaya Vishwavidyapeeth (Chinmaya University)** — Ernakulam, Kerala
+* **Chinmaya Vishwavidyapeeth — School of Kalā and Indian Performing Arts** — Ernakulam, Kerala
+* **The Chinmaya International Foundation (CIF)** — Veliyanad, Ernakulam, Kerala
+* **Central Sanskrit University — Guruvayoor Campus (formerly Rashtriya Sanskrit Sansthan, Thrissur)** — Thrissur, Kerala
+* **International Institute of Sanskrit and Yogic Studies** — Kerala
+* **Center for Traditional Education and Culture** — Kerala
+* **National Sanskrit University (formerly Rashtriya Sanskrit Vidyapeetha)** — Tirupati, Andhra Pradesh
+* **Central Sanskrit University — Tirupati Campus (formerly Rashtriya Sanskrit Sansthan, Tirupati)** — Tirupati, Andhra Pradesh
+* **Sri Venkateswara Vedic University** — Tirupati, Andhra Pradesh
+* **Sri Sathya Sai University for Human Excellence** — Kalaburagi, Karnataka *(listed as Andhra Pradesh in upstream snapshot)*
+* **Vaidic Vidya Gurukulam** — Andhra Pradesh
+* **Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya (SCSVMV)** — Kanchipuram, Tamil Nadu
+* **Tamil Nadu Sanskrit University** — Thanjavur, Tamil Nadu
+* **Madurai Kamaraj University** — Madurai, Tamil Nadu
+* **Rashtriya Sanskrit Mahavidyalaya** — Tiruchirapalli, Tamil Nadu
+* **Institute of Sanskrit and Indological Studies, University of Mysore** — Mysuru, Karnataka
+* **Shri Veda Bharathi** — Bengaluru, Karnataka
+* **Sri Sri Ravi Shankar Vidya Mandir Trust** — Bengaluru, Karnataka
+* **Sri Vyasa Veda Vidya Peetham** — Karnataka
+
+</details>
+
+<details>
+<summary><strong>West & Central India (Maharashtra, Gujarat, Rajasthan, Madhya Pradesh & Chhattisgarh) — 16 Institutions</strong></summary>
+
+* **Kavikulaguru Kalidas Sanskrit University** — Ramtek, Maharashtra
+* **Rashtrasant Tukadoji Maharaj Nagpur University** — Nagpur, Maharashtra
+* **Jnanapravaha Mumbai** — Mumbai, Maharashtra
+* **K J Somaiya Bharatiya Sanskriti Peetham** — Mumbai, Maharashtra
+* **International Vedic Vision Research Foundation** — Maharashtra
+* **Advaita Academy** — Maharashtra
+* **Shree Somnath Sanskrit University** — Veraval, Gujarat
+* **Bhartiya Sanskriti Darshan Trust** — Gujarat
+* **Jagadguru Ramanandacharya Rajasthan Sanskrit University (Rajasthan Sanskrit University)** — Jaipur, Rajasthan
+* **Central Sanskrit University — Jaipur Campus (formerly Rashtriya Sanskrit Sansthan, Jaipur)** — Jaipur, Rajasthan
+* **Maharshi Dayanand Saraswati University** — Ajmer, Rajasthan
+* **Maharshi Sandipani Rashtriya Vedavidya Pratishthan** — Ujjain, Madhya Pradesh
+* **Maharshi Panini Sanskrit Evam Vedic Vishwavidyalaya** — Ujjain, Madhya Pradesh
+* **Central Sanskrit University — Bhopal Campus (formerly Rashtriya Sanskrit Sansthan, Bhopal)** — Bhopal, Madhya Pradesh
+* **Shri Jaya Shankar Prasad Sanskrit Vishvavidyalaya** — Chhattisgarh
+
+</details>
+
+<details>
+<summary><strong>East India (Odisha & West Bengal) — 7 Institutions</strong></summary>
+
+* **Shri Jagannath Sanskrit Vishvavidyalaya** — Puri, Odisha
+* **Central Sanskrit University — Shri Sadashiv Campus (formerly Rashtriya Sanskrit Sansthan / Vidyapeeth, Puri)** — Puri, Odisha
+* **Sri Sri University** — Cuttack, Odisha
+* **Shri Shankaracharya University of Sanskrit** — Bhubaneswar, Odisha
+* **The Sanskrit College and University** — Kolkata, West Bengal
+* **Central Sanskrit University — Kolkata Campus (formerly Rashtriya Sanskrit Sansthan, Kolkata)** — Kolkata, West Bengal
+
+</details>
+
+<details>
+<summary><strong>International Centers (USA & United Kingdom) — 4 Institutions</strong></summary>
+
+* **Oxford Centre for Hindu Studies (OCHS)** — Oxford, United Kingdom
+* **Centre for Indic Studies, University of Massachusetts Dartmouth** — Massachusetts, USA
+* **Maharishi International University (formerly Maharishi University of Management)** — Fairfield, Iowa, USA
+* **American Institute of Vedic Studies** — Santa Fe, New Mexico, USA
+
+</details>
+
+
+## 7. Open-Source Projects & Computational Tools (`FOSS`)
+
+### Programming Languages & Developer Environments
+* [Vedic Programming Language (`vedic-lang/vedic`)](https://github.com/vedic-lang/vedic) — Rust-based interpreter allowing developers to write modern programs using Sanskrit keywords and Devanagari syntax. `[Devanagari]` `[FOSS]`
+* [Vedic Online IDE (`vedic-lang/vedic-ide`)](https://github.com/vedic-lang/vedic-ide) — Web-based interactive development environment for writing and running Vedic Sanskrit code in the browser. `[Devanagari]` `[FOSS]`
+
+### Morphological Parsers, Sandhi & Prosody (`Chandas`)
+* [Morpheus Sanskrit (`mbykov/morpheus-sanskrit`)](https://github.com/mbykov/morpheus-sanskrit) — Node.js compound (*samāsa*) splitter and morphological analyzer supporting Devanagari and SLP1 input. `[Devanagari]` `[FOSS]`
+* [Sanskrit Sandhi Rules (`mbykov/sandhi`)](https://github.com/mbykov/sandhi) — Node.js module implementing classical external *sandhi* joining and splitting rules. `[Devanagari]` `[FOSS]`
+* [Chanda — Sanskrit Meter Analyzer (`hrishikeshrt/chanda`)](https://github.com/hrishikeshrt/chanda) — Computational prosody tool for identifying Sanskrit poetic meters (*chandas*) and *gaṇa* patterns. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Smart Sanskrit Annotator (`iamdsc/smart-sanskrit-annotator`)](https://github.com/iamdsc/smart-sanskrit-annotator) — Python/Django machine-learning web application for morphological tagging and word-level annotation. `[Devanagari]` `[FOSS]`
+* [Sanskrit Transliterator (`ThamaluM/sanskrit-translit`)](https://github.com/ThamaluM/sanskrit-translit) — Lightweight transliteration utility for converting Sanskrit across script encodings. `[Devanagari]` `[IAST]` `[FOSS]`
+
+### Corpora, Textual Alignment & AI / Speech (`NLP` & `TTS`)
+* [AI4Bhārat (`AI4Bharat`)](https://github.com/AI4Bharat) — Open-source Indic NLP, speech recognition, translation (`IndicTrans2`), and annotation suites supporting Sanskrit. `[Devanagari]` `[Audio]` `[FOSS]`
+* [Itihāsa Translation Dataset (`rahular/itihasa`)](https://github.com/rahular/itihasa) — Large-scale parallel corpus of 93,000 Sanskrit *ślokas* from the *Rāmāyaṇa* and *Mahābhārata* paired with English translations. `[Devanagari]` `[FOSS]`
+* [Sanskrit Text Alignment (`chchch/sanskrit-alignment`)](https://github.com/chchch/sanskrit-alignment) — Sequence alignment (*helayo*) and phylogenetic stemma reconstruction tools for critical editions of Sanskrit manuscripts. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Brucheion Manuscript Curation (`tylergneill/Brucheion_tgn`)](https://github.com/tylergneill/Brucheion_tgn) — Digital philology environment for transcribing, aligning, and editing Sanskrit manuscript witnesses. `[IAST]` `[FOSS]`
+* [Sanskrit Text-to-Speech (`SameeraMurthy/sanskrit-tts`)](https://github.com/SameeraMurthy/sanskrit-tts) — Speech synthesis project generating spoken audio from Devanagari Sanskrit text. `[Devanagari]` `[Audio]` `[FOSS]`
+
+### Offline Dictionaries, Readers & Learning Apps
+* [Desktop Sanskrit-English Dictionary (`snskrt/desktop-dict`)](https://github.com/snskrt/desktop-dict) — Cross-platform Electron desktop app bundling offline Monier-Williams and Apte SQLite databases from Cologne Lexicon. `[Devanagari]` `[IAST]` `[FOSS]`
+* [Sanskrit Dict CLI (`hemanth/sanskrit-dict`)](https://github.com/hemanth/sanskrit-dict) — Node.js command-line and library utility for quick Sanskrit word definitions. `[FOSS]`
+* [Vālmīki Rāmāyaṇa Web Edition (`svenkatreddy/Ramayana_Book`)](https://github.com/svenkatreddy/Ramayana_Book) — Static reader for all 24,000 verses of Vālmīki's *Rāmāyaṇa* with verse-aligned English, Hindi, and Telugu translations. `[Devanagari]` `[Multi-Script]` `[FOSS]`
+* [Bhagavad Gītā Web App (`WebApps4u/bhagavad-gita`)](https://github.com/WebApps4u/bhagavad-gita) — Open-source web reader for browsing *Bhagavad Gītā* chapters and verses. `[Devanagari]` `[FOSS]`
+* [VidVan (`saurabhhere/VidVan`)](https://github.com/saurabhhere/VidVan) — Open-source Sanskrit knowledge and study application. `[Devanagari]` `[FOSS]`
+* [Sanskritam (`mrpirated/Sanskritam`)](https://github.com/mrpirated/Sanskritam) — Community Sanskrit learning and text repository. `[Devanagari]` `[FOSS]`
+* [Sanskriti (`killerpanda101/sanskriti`)](https://github.com/killerpanda101/sanskriti) — Open-source Sanskrit language and cultural reference project. `[FOSS]`
+* [PEZ Sanskrit (`PEZ/Sanskrit`)](https://github.com/PEZ/Sanskrit) — Personal Sanskrit study notes, scripts, and learning exercises. `[FOSS]`
+* [Halunka Sanskrit (`halunka/sanskrit`)](https://github.com/halunka/sanskrit) — Sanskrit text and linguistic utilities repository. `[FOSS]`
+* [simplySanskrit (`vananasun/simplySanskrit`)](https://github.com/vananasun/simplySanskrit) — `[⚠ 404 — Needs Archive/Replacement]` Introductory Sanskrit learning repository (no longer available at original GitHub URL).
+
+---
+
+## 8. Complex-Script Font & Offline Setup
+
+To ensure zero missing-glyph boxes ("tofu" `□`) when reading Devanagari (`देवनागरी`), Vedic *svara* accent marks (`U+0951–U+0952`), or Grantha/multi-script texts across desktop and mobile environments:
+
+* **Linux (Debian / Ubuntu / Fedora):** Install Google's open-source complex-script fonts (`sudo apt install fonts-noto-core fonts-noto-extra` or `dnf install google-noto-sans-devanagari-fonts google-noto-serif-devanagari-fonts`) for full HarfBuzz conjunct shaping.
+* **Android & Termux:** Android includes `Noto Sans Devanagari` system-wide; for terminal or offline CLI dictionary lookups (`indic-dict/stardict-sanskrit` with `sdcv`), use a Unicode-compliant terminal font with Devanagari fallback enabled.
+* **Offline Study Stack:** Pair [Indic-Dict StarDict Sanskrit](https://github.com) (or [Desktop Sanskrit-English Dictionary](https://github.com/snskrt/desktop-dict)) with local clones of [Itihāsa](https://github.com/rahular/itihasa) or [Vālmīki Rāmāyaṇa](https://github.com/svenkatreddy/Ramayana_Book) for 100% air-gapped Sanskrit reading and lookup.
+
+
 
 # awesome-sanskrit
 A curated list of anything and everything related to Sanskrit in one place.
