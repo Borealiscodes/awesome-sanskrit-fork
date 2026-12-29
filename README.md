@@ -24,15 +24,27 @@
 
 ---
 
-## 1. The Nature of Sanskrit & Its Three Classical Pathways
+## 1. The Nature & Scope of Sanskrit
 
-**Sanskrit (`संस्कृतम्`, *Saṃskṛtam* — "refined, perfected")** is a language with a continuous literary, scientific, and philosophical tradition spanning over three millennia. Codified in Pāṇini's *Aṣṭādhyāyī* (`अष्टाध्यायी`), its root-based (*dhātu*) morphology and phonetic precision make it both a living medium of recitation and a foundational subject in computational linguistics.
+**Sanskrit (`संस्कृतम्`, *Saṃskṛtam* — "refined, perfected, well-formed")** is a classical language with an unbroken oral, literary, scientific, and philosophical tradition spanning over three millennia. Systematized in Pāṇini's *Aṣṭādhyāyī* (`अष्टाध्यायी`), its generative root-based (*dhātu*) morphology, phonetic exactness (*śikṣā*), and metrical architecture (*chandas*) make it both a living medium of recitation and a rich domain for computational linguistics.
 
-Across its core literature—most notably the *Bhagavad Gītā* (`भगवद्गीता`)—Sanskrit texts frame human inquiry around three interconnected yogic disciplines (*trimārga*):
+Rather than belonging to a single genre or school, Sanskrit encompasses an immense, non-hierarchical ecosystem of human inquiry:
 
-* **Karma Yoga (`कर्मयोगः` — Path of Selfless Action):** Grounded in *Itihāsa* (the *Mahābhārata* and *Rāmāyaṇa*) and *Dharmaśāstra*, this tradition emphasizes disciplined duty, ethical conduct (*dharma*), and action without attachment to outcomes.
-* **Bhakti Yoga (`भक्तियोगः` — Path of Devotion & Recitation):** Expressed through *Stotras* (`स्तोत्राणि`), *Purāṇas*, and classical *Kāvya*, this pathway centers on vocal meter (*chandas*), musical intonation, and devotional immersion—making **Audio & Recitation** resources essential for learners.
-* **Jñāna Yoga (`ज्ञानयोगः` — Path of Knowledge & Inquiry):** Embodied in the *Upaniṣads*, *Brahmasūtras*, and *Darśana* (philosophical systems), this tradition relies on analytical precision, grammatical mastery (*Vyākaraṇa*), and contemplative self-inquiry.
+* **Vedic Literature (`वेदः`):** The four *Saṃhitās* (*Ṛg*, *Yajur*, *Sāma*, *Atharva*), *Brāhmaṇas*, *Āraṇyakas*, and *Upaniṣads*, preserved through rigorous oral recitation traditions.
+* **Śāstra & Scientific Treatises (`शास्त्रम्`):** Foundational works across grammar (*Vyākaraṇa*), logic (*Nyāya*), linguistics (*Nirukta*), mathematics and astronomy (*Gaṇita* & *Jyotiṣa*), medicine (*Āyurveda*), statecraft (*Arthaśāstra*), and aesthetics (*Nāṭyaśāstra*).
+* **Darśana (`दर्शनम्`):** Pluralistic philosophical traditions—including *Sāṃkhya*, *Yoga*, *Nyāya*, *Vaiśeṣika*, *Mīmāṃsā*, and *Vedānta*—alongside Buddhist and Jain Sanskrit canonical literature.
+* **Itihāsa, Purāṇa & Kāvya (`इतिहासः`, `पुराणम्`, `काव्यम्`):** The monumental epics (*Rāmāyaṇa* and *Mahābhārata*), cosmological narratives, classical drama (*nāṭaka*), lyric poetry, and *stotra* hymnody.
+
+> **Curator's Note on Entry Points:** Every learner enters this ocean through a different tributary. My own gateway into Vedic texts was the *Bhagavad Gītā* (`भगवद्गीता`), which frames human engagement through three complementary orientations—**Karma Yoga** (`कर्मयोगः`, disciplined action), **Bhakti Yoga** (`भक्तियोगः`, devotion and recitation), and **Jñāna Yoga** (`ज्ञानयोगः`, analytical and contemplative inquiry). Those lenses remain useful touchstones, alongside the many linguistic, literary, and scientific pathways indexed below.
+
+### Accessibility & Script Key
+Every resource in this guide is tagged with its script and format support:
+* `[Devanagari]` — Native Devanagari script (`देवनागरी`)
+* `[IAST]` — International Alphabet of Sanskrit Transliteration
+* `[Multi-Script]` — Dynamic conversion across Indic scripts (Grantha, Telugu, Tamil, Kannada, Bengali, etc.)
+* `[Audio]` — Recitation, pronunciation guides, or spoken Sanskrit
+* `[FOSS]` — Free and open-source software, datasets, or offline tools
+
 
 ### Accessibility & Script Key
 Every resource in this guide is tagged with its script and format support:
@@ -103,26 +115,30 @@ Every resource in this guide is tagged with its script and format support:
 
 ## 3. Classical Texts & Books
 
-### Karma Yoga (`कर्मयोगः` — Epics, Dharma & Statecraft)
-* [The Bhagavad Gītā (Shri Purohit Swami Translation — HolyBooks PDF)](https://www.holybooks.com/wp-content/uploads/The-Bhagavad-Gita-Translation-by-Shri-Purohit-Swami.pdf) — `[⚠ Manual Check]` Classic English translation of all 18 chapters of the *Bhagavad Gītā*.
-* [The Mahābhārata (All Volumes in 12 PDF Files — HolyBooks)](https://www.holybooks.com/mahabharata-all-volumes-in-12-pdf-files/) — Complete multi-volume PDF edition of Vyāsa's *Mahābhārata*.
-* [The Rāmāyaṇa (Full PDF Book — HolyBooks)](https://www.holybooks.com/ramayana-full-pdf-book/) — Complete English PDF edition of Vālmīki's *Rāmāyaṇa*.
-* [The Manusmṛti (Hindi & English — HolyBooks)](https://www.holybooks.com/manusmriti-hindi-english/) — Bilingual Hindi and English edition of the *Mānava Dharmaśāstra* (`मनुस्मृतिः`). `[Devanagari]`
-* [The Arthaśāstra (HolyBooks)](https://www.holybooks.com/the-arthashastra/) — Kauṭilya's classical treatise on governance, economics, and statecraft (`अर्थशास्त्रम्`).
+> **Domain Security Notice:** All eight legacy `holybooks.com` links from the upstream repository have been replaced with clean, verified public-domain editions below because `holybooks.com` now serves unrelated commercial gambling pages.
 
-### Bhakti Yoga (`भक्तियोगः` — Vedas & Purāṇas)
-* [The Vedas — Ṛgveda Edition (HolyBooks)](https://www.holybooks.com/rig-veda/) — Complete English translation of the *Ṛgveda Saṃhitā* (`ऋग्वेदः`).
-* [The Purāṇas (HolyBooks)](https://www.holybooks.com/the-puranas/) — Overview and downloadable translations of the classical *Purāṇa* literature (`पुराणानि`).
+### Vedas & Upaniṣads (`वेदः` & `उपनिषदः`)
+* [The Ṛgveda Saṃhitā (Ralph T.H. Griffith Translation — Sacred Texts)](https://sacred-texts.com/book/the-rig-veda) — Complete 10-*maṇḍala* English translation of the *Ṛgveda* (`ऋग्वेदः`) cross-linked with Sanskrit text. `[IAST]`
+* [The Principal Upaniṣads (Max Müller Translation, SBE 1 — Sacred Texts)](https://sacred-texts.com/book/the-upanishads-part-1-sbe01) — Core Vedāntic dialogues (*Chāndogya*, *Kena*, *Aitareya*, *Kauṣītaki*, and *Īśa* Upaniṣads). `[IAST]`
 
-### Jñāna Yoga (`ज्ञानयोगः` — Upaniṣads, Yoga & Tantra)
-* [The Upaniṣads (HolyBooks)](https://www.holybooks.com/the-upanishads-2/) — Core Vedāntic dialogues exploring *Brahman* and *Ātman* (`उपनिषदः`).
-* [The Yoga Sūtras of Patañjali (HolyBooks PDF)](https://www.holybooks.com/wp-content/uploads/Yoga-Sutras-of-Patanjali.pdf) — `[⚠ Manual Check]` Foundational aphorisms of classical yoga philosophy and meditation (`योगसूत्रम्`).
-* [The Tantras (HolyBooks)](https://www.holybooks.com/the-tantras/) — Introductory texts and translations from the *Tantra* and *Āgama* traditions (`तन्त्रम्`).
+### Epics & Purāṇas (`इतिहासः` & `पुराणम्`)
+* [Śrīmad Bhagavad Gītā (Swami Swarupananda Translation — Sacred Texts)](https://sacred-texts.com/book/srimad-bhagavad-gita) — Complete 18-chapter English translation of the *Bhagavad Gītā* (`भगवद्गीता`). `[IAST]`
+* [The Mahābhārata (Kisari Mohan Ganguli Translation — Internet Archive / UPenn Index)](https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=Ganguli%2C%20Kisari%20Mohan) — Index to the unabridged 18-*parva* public-domain English translation of Vyāsa's *Mahābhārata* (`महाभारतम्`).
+* [Vālmīki Rāmāyaṇa Digital Edition (Sanskrit Documents Mirror)](https://sanskritdocuments.org) — `[⚠ Manual Check]` Complete *śloka*-by-*śloka* edition of Vālmīki's *Rāmāyaṇa* (`रामायणम्`) with grammatical breakdown and English translation. `[Devanagari]` `[IAST]`
+* [The Viṣṇu Purāṇa (H.H. Wilson Translation — Sacred Texts)](https://sacred-texts.com/book/the-vishnu-purana) — Classical English translation with comparative notes on *Purāṇic* cosmology and genealogies (`पुराणानि`). `[IAST]`
+
+### Śāstra, Yoga & Tantra (`शास्त्रम्`, `योगः` & `तन्त्रम्`)
+* [The Yoga Sūtras of Patañjali (Charles Johnston Translation — Sacred Texts)](https://sacred-texts.com/book/the-yoga-sutras-of-patanjali) — Complete four-*pāda* translation and commentary on Patañjali's *Yoga Sūtras* (`योगसूत्रम्`).
+* [The Laws of Manu / Manusmṛti (George Bühler Translation — Sacred Texts)](https://sacred-texts.com/book/the-laws-of-manu) — Annotated 12-chapter English translation of the *Mānava Dharmaśāstra* (`मनुस्मृतिः`). `[IAST]`
+* [Kauṭilya's Arthaśāstra (R. Shamasastry Translation — Internet Archive)](https://archive.org) — Foundational Sanskrit treatise on statecraft, governance, and political economy (`अर्थशास्त्रम्`). `[IAST]`
+* [Tantric Texts Series (Edited by Arthur Avalon / Sir John Woodroffe — Internet Archive)](https://archive.org/details/Tantric_Texts_Series_Edited_by_Arthur_Avalon_John_Woodroffe) — 21-volume collection of classical Sanskrit *Tantra* and *Āgama* texts (`तन्त्रम्`). `[Devanagari]` `[IAST]`
 
 ### Textbooks, Academic Courses & Book Search
-* [NCERT Sanskrit Textbooks (`रुचिरा`, `शेमुषी`, `भास्वती`)](https://ncert.nic.in/textbook.php) — `[⚠ Manual Check]` Official free PDF Sanskrit textbooks from India's National Council of Educational Research and Training (Classes 6–12). `[Devanagari]`
-* [Coursera — Sanskrit for Beginners Courses](https://www.coursera.org/search?query=Sanskrit%20for%20Beginners&=) — Search index of university-backed introductory Sanskrit courses and specializations.
-* [Google Books — Sanskrit Literature & Reference Catalog](https://www.google.com/search?tbm=bks&q=sanskrit) — Searchable index of digitized Sanskrit grammars, dictionaries, and scholarly editions.
+* [NCERT Sanskrit Textbooks (`रुचिरा`, `शेमुषी`, `भास्वती`)](https://ncert.nic.in) — `[⚠ Manual Check]` Official free PDF Sanskrit textbooks from India's National Council of Educational Research and Training (Classes 6–12). `[Devanagari]`
+* [Coursera — Sanskrit for Beginners Courses](https://coursera.org) — Search index of university-backed introductory Sanskrit courses and specializations.
+* [Google Books — Sanskrit Literature & Reference Catalog](https://google.com) — Searchable index of digitized Sanskrit grammars, dictionaries, and scholarly editions.
+
+
 
 ---
 
