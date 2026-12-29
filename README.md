@@ -15,6 +15,16 @@
 
 ---
 
+## 🌐 Websites, Dictionaries & Digital Archives
+
+* [LearnSanskrit.org](https://learnsanskrit.org "LearnSanskrit.org") — Beginner-to-advanced Sanskrit grammar guides (*vyākaraṇa-praveśaḥ*), word-by-word text analysis (Ambuda), and script conversion tools (`Sanscript`) `[Devanagari | Multi-Script | IAST | CC-BY-4.0]`.
+* [Sanskrit Documents Collection](https://sanskritdocuments.org/ "Sanskrit Documents Collection") — Volunteer-maintained digital library of classical texts, *stotras*, dictionaries, and learning tools with a multi-script switcher `[Devanagari | Bangla | Gujarati | Gurmukhi | Kannada | Malayalam | Odia | Tamil | Telugu | IAST]`.
+* [Central Sanskrit University (New Delhi)](https://www.sanskrit.nic.in/ "Central Sanskrit University") — Official portal for India's multi-campus Sanskrit university, featuring e-journals (*Sanskrit Vimarsah*), distance learning, and digital archives `[Devanagari | Hindi | English]`.
+* [Gita Supersite (IIT Kanpur)](https://www.gitasupersite.iitk.ac.in/srimad?language=dv&field_chapter_value=1&field_nsutra_value=1 "Gita Supersite IIT Kanpur") — Verse-by-verse *Śrīmad Bhagavad Gītā* with classical commentaries, multi-script display, and audio recitation `[Devanagari | Multi-Script | IAST | Audio]`.
+* [Cologne Digital Sanskrit Dictionaries](https://www.sanskrit-lexicon.uni-koeln.de/ "Cologne Digital Sanskrit Dictionaries") — Searchable scholarly lexicons (Monier-Williams, Apte, Böhtlingk, and others) hosted by the University of Cologne `[Devanagari | IAST | FOSS]`.
+* [Sree Sankaracharya University of Sanskrit (Kalady)](https://ssus.ac.in/ "Sree Sankaracharya University of Sanskrit") — Academic departments, digital library resources, and Sanskrit research programmes in Kerala `[Devanagari | Malayalam | English]`.
+* [Gaiea Sanskrit](https://www.gaieasanskrit.com/ "Gaiea Sanskrit") — Vocal pronunciation resources, chanted verses, workshops, and musical Sanskrit learning materials `[Devanagari | IAST | Audio]`.
+* [Sanskriti School (New Delhi)](https://www.sanskritischool.edu.in/ "Sanskriti School") — K–12 educational institution in New Delhi `[English]`.
 
 # awesome-sanskrit
 A curated list of anything and everything related to Sanskrit in one place.
