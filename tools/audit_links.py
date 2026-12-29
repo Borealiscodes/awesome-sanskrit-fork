@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import ssl
 import sys
 import urllib.error
 import urllib.request
@@ -21,31 +22,46 @@ def normalize_url(url: str) -> str:
     return url.rstrip("/").lower()
 
 
-def check_url_live(url: str, timeout: float = 8.0) -> tuple[bool, str]:
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; AwesomeSanskritAccessibilityBot/1.0)"}
+def check_url_live(url: str, timeout: float = 8.0) -> tuple[str, str]:
+    """Return ('OK' | 'MANUAL' | 'DEAD', detail_message)."""
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        ),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    }
     for method in ("HEAD", "GET"):
         req = urllib.request.Request(url, headers=headers, method=method)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 code = getattr(resp, "status", 200)
                 if 200 <= code < 400:
-                    return True, f"HTTP {code}"
-                return False, f"HTTP {code}"
+                    return "OK", f"HTTP {code}"
+                return "DEAD", f"HTTP {code}"
         except urllib.error.HTTPError as exc:
-            if method == "HEAD" and exc.code in (403, 405):
+            if method == "HEAD" and exc.code in (400, 403, 405, 429):
                 continue
-            return False, f"HTTP {exc.code}"
+            if exc.code in (400, 403, 429):
+                return "MANUAL", f"HTTP {exc.code} (bot-protected; verify in browser)"
+            return "DEAD", f"HTTP {exc.code}"
+        except urllib.error.URLError as exc:
+            if isinstance(exc.reason, ssl.SSLCertVerificationError):
+                return "MANUAL", f"SSL chain warning ({exc.reason.verify_message}); verify in browser"
+            if method == "HEAD":
+                continue
+            return "DEAD", f"URLError: {exc.reason}"
         except Exception as exc:  # noqa: BLE001
             if method == "HEAD":
                 continue
-            return False, f"{type(exc).__name__}: {exc}"
-    return False, "Unreachable"
+            return "DEAD", f"{type(exc).__name__}: {exc}"
+    return "DEAD", "Unreachable"
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Audit README.md for accessibility and script preservation.")
     parser.add_argument("readme", nargs="?", default="README.md", help="Path to Markdown file (default: README.md)")
-    parser.add_argument("--strict", action="store_true", help="Exit non-zero if bare URLs, duplicates, or HTTP links exist")
+    parser.add_argument("--strict", action="store_true", help="Exit non-zero if bare URLs, duplicates, HTTP, or dead links exist")
     parser.add_argument("--check-network", action="store_true", help="Verify live HTTP status of all unique URLs")
     args = parser.parse_args()
 
@@ -113,14 +129,18 @@ def main() -> int:
             print(f"  {url}")
 
     dead_links: list[tuple[str, str]] = []
+    manual_links: list[tuple[str, str]] = []
     if args.check_network:
         unique_urls = list(dict.fromkeys(all_urls))
         print(f"\nChecking live reachability for {len(unique_urls)} unique URLs...")
         for url in unique_urls:
-            ok, detail = check_url_live(url)
-            if not ok:
+            status, detail = check_url_live(url)
+            if status == "DEAD":
                 dead_links.append((url, detail))
-                print(f"  [DEAD] {url} -> {detail}")
+                print(f"  [DEAD]         {url} -> {detail}")
+            elif status == "MANUAL":
+                manual_links.append((url, detail))
+                print(f"  [MANUAL CHECK] {url} -> {detail}")
 
     if args.strict and (bare_urls or duplicates or insecure_http or dead_links):
         print("\n[FAIL] Strict accessibility gate failed.")
