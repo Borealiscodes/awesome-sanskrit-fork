@@ -1,7 +1,7 @@
 > ## 🔬 Accessible & Script-Preserving Research Fork (`Borealiscodes/awesome-sanskrit-fork`)
 >
 > **Maintainer:** Borealis Serenity Hedling ([`@Borealiscodes`](https://github.com) • ORCID: `0009-0004-7968-5707`)  
-> **Upstream Repository:** [`codefordharma/awesome-sanskrit`](https://github.com)  
+> **Upstream Repository:** [`codefordharma/awesome-sanskrit`](https://github.com/codefordharma/awesome-sanskrit)  
 > **Roadmap & Audit Spec:** [`ACCESSIBILITY_ROADMAP.md`](./ACCESSIBILITY_ROADMAP.md)  
 >
 > ### Purpose of This Fork
