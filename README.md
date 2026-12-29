@@ -134,7 +134,7 @@ Every resource in this guide is tagged with its script and format support:
 ### Śāstra, Yoga & Tantra (`शास्त्रम्`, `योगः` & `तन्त्रम्`)
 * [The Yoga Sūtras of Patañjali (Charles Johnston Translation — Sacred Texts)](https://sacred-texts.com/book/the-yoga-sutras-of-patanjali) — Complete four-*pāda* translation and commentary on Patañjali's *Yoga Sūtras* (`योगसूत्रम्`).
 * [The Laws of Manu / Manusmṛti (George Bühler Translation — Sacred Texts)](https://sacred-texts.com/book/the-laws-of-manu) — Annotated 12-chapter English translation of the *Mānava Dharmaśāstra* (`मनुस्मृतिः`). `[IAST]`
-* [Kauṭilya's Arthaśāstra (R. Shamasastry Translation — Internet Archive)](https://archive.org) — Foundational Sanskrit treatise on statecraft, governance, and political economy (`अर्थशास्त्रम्`). `[IAST]`
+* [Kauṭilya's Arthaśāstra (R. Shamasastry Translation — Internet Archive)](https://archive.org/details/in.gov.ignca.900) — Foundational Sanskrit treatise on statecraft, governance, and political economy (`अर्थशास्त्रम्`). `[IAST]`
 * [Tantric Texts Series (Edited by Arthur Avalon / Sir John Woodroffe — Internet Archive)](https://archive.org/details/Tantric_Texts_Series_Edited_by_Arthur_Avalon_John_Woodroffe) — 21-volume collection of classical Sanskrit *Tantra* and *Āgama* texts (`तन्त्रम्`). `[Devanagari]` `[IAST]`
 
 ### Textbooks, Academic Courses & Book Search
