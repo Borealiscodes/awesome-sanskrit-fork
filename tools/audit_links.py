@@ -11,6 +11,7 @@ import urllib.request
 from collections import Counter
 from pathlib import Path
 
+INLINE_CODE_RE = re.compile(r"`[^`]+`")
 MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 BARE_URL_RE = re.compile(r"(?<!\]\()(?<!<)(https?://[^\s)>]+)")
 DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
@@ -59,18 +60,19 @@ def main() -> int:
     # 1. Devanagari script presence check (U+0900..U+097F)
     devanagari_chars = DEVANAGARI_RE.findall(text)
 
-    # 2. Extract Markdown links vs. bare URLs
+    # 2. Extract Markdown links vs. bare URLs (ignoring inline `code` examples)
     md_links: list[tuple[int, str, str]] = []
     bare_urls: list[tuple[int, str]] = []
     all_urls: list[str] = []
 
     for lineno, line in enumerate(lines, start=1):
-        for match in MD_LINK_RE.finditer(line):
+        no_code = INLINE_CODE_RE.sub("", line)
+        for match in MD_LINK_RE.finditer(no_code):
             anchor, url = match.group(1).strip(), match.group(2).strip()
             md_links.append((lineno, anchor, url))
             all_urls.append(url)
 
-        scrubbed = MD_LINK_RE.sub("", line)
+        scrubbed = MD_LINK_RE.sub("", no_code)
         for match in BARE_URL_RE.finditer(scrubbed):
             url = match.group(1).strip()
             bare_urls.append((lineno, url))
