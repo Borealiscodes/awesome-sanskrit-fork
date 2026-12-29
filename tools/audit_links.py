@@ -8,6 +8,7 @@ import re
 import ssl
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter
 from pathlib import Path
@@ -17,9 +18,23 @@ MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 BARE_URL_RE = re.compile(r"(?<!\]\()(?<!<)(https?://[^\s)>]+)")
 DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
 
+# Domains confirmed hijacked, repurposed for spam/gambling, or malicious
+BLOCKED_DOMAINS: dict[str, str] = {
+    "holybooks.com": "Expired domain taken over by offshore online casino affiliate spam (audited Dec 2026)",
+}
+
 
 def normalize_url(url: str) -> str:
     return url.rstrip("/").lower()
+
+
+def match_blocked_domain(url: str) -> tuple[str, str] | None:
+    """Return (blocked_domain, reason) if URL host matches or is a subdomain of a blocked domain."""
+    host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    for domain, reason in BLOCKED_DOMAINS.items():
+        if host == domain or host.endswith(f".{domain}"):
+            return domain, reason
+    return None
 
 
 def check_url_live(url: str, timeout: float = 8.0) -> tuple[str, str]:
@@ -61,7 +76,11 @@ def check_url_live(url: str, timeout: float = 8.0) -> tuple[str, str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Audit README.md for accessibility and script preservation.")
     parser.add_argument("readme", nargs="?", default="README.md", help="Path to Markdown file (default: README.md)")
-    parser.add_argument("--strict", action="store_true", help="Exit non-zero if bare URLs, duplicates, HTTP, or dead links exist")
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="Exit non-zero if bare URLs, duplicates, HTTP, blocked domains, or dead links exist",
+    )
     parser.add_argument("--check-network", action="store_true", help="Verify live HTTP status of all unique URLs")
     args = parser.parse_args()
 
@@ -94,10 +113,15 @@ def main() -> int:
             bare_urls.append((lineno, url))
             all_urls.append(url)
 
-    # 3. Check duplicates & insecure HTTP
+    # 3. Check duplicates, insecure HTTP, and blocked/hijacked domains
     normalized_counts = Counter(normalize_url(u) for u in all_urls)
     duplicates = {u: c for u, c in normalized_counts.items() if c > 1}
     insecure_http = [u for u in dict.fromkeys(all_urls) if u.startswith("http://")]
+    blocked_hits: list[tuple[str, str, str]] = []
+    for url in dict.fromkeys(all_urls):
+        hit = match_blocked_domain(url)
+        if hit:
+            blocked_hits.append((url, hit[0], hit[1]))
 
     # 4. Report
     print(f"=== Accessibility & Script Audit: {path} ===")
@@ -106,6 +130,7 @@ def main() -> int:
     print(f"Bare URLs (screen-reader barrier):    {len(bare_urls)}")
     print(f"Duplicate URLs:                       {len(duplicates)}")
     print(f"Insecure http:// URLs:                {len(insecure_http)}")
+    print(f"Blocked/hijacked domains:             {len(blocked_hits)}")
 
     if not devanagari_chars:
         print("\n[FAIL] No Devanagari Unicode characters found! Possible script attrition.")
@@ -128,6 +153,11 @@ def main() -> int:
         for url in insecure_http:
             print(f"  {url}")
 
+    if blocked_hits:
+        print("\n[WARN] Blocked/hijacked domains detected:")
+        for url, domain, reason in blocked_hits:
+            print(f"  {url} ({domain}: {reason})")
+
     dead_links: list[tuple[str, str]] = []
     manual_links: list[tuple[str, str]] = []
     if args.check_network:
@@ -142,7 +172,7 @@ def main() -> int:
                 manual_links.append((url, detail))
                 print(f"  [MANUAL CHECK] {url} -> {detail}")
 
-    if args.strict and (bare_urls or duplicates or insecure_http or dead_links):
+    if args.strict and (bare_urls or duplicates or insecure_http or blocked_hits or dead_links):
         print("\n[FAIL] Strict accessibility gate failed.")
         return 1
 
