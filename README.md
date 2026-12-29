@@ -120,6 +120,9 @@ Every resource in this guide is tagged with its script and format support:
 ## 3. Classical Texts & Books
 
 > **Domain Security Notice:** All eight legacy `holybooks.com` links from the upstream repository have been replaced with clean, verified public-domain editions below because `holybooks.com` now serves unrelated commercial gambling pages.
+- [The Gambler's Lament — *Ṛgveda* 10.34 (*Akṣa Sūkta*, Ralph T.H. Griffith Translation — Sacred Texts)](https://sacred-texts.com/book/the-rig-veda/rig-veda-book-10-hymn-xxxiv-dice-etc) — A 14-verse Vedic monologue in which a ruined dice player describes the irresistible pull of the brown *Vibhīdaka* nuts (*"cold themselves, they burn the heart to ashes"*), concluding with the solar deity Savitṛ's counsel to abandon the gaming board and cultivate one's own land instead (*akṣair mā dīvyaḥ kṛṣim it kṛṣasva*). `[IAST]`
+  - **Curator's Easter Egg:** Included both as a classic literary entry point and as an ironic nod to the 2026 `holybooks.com` casino takeover above—proving that even when ancient scriptures get hijacked by modern gambling portals, the *Ṛgveda* already wrote the original cautionary tale three millennia ago.
+
 
 ### Vedas & Upaniṣads (`वेदः` & `उपनिषदः`)
 * [The Ṛgveda Saṃhitā (Ralph T.H. Griffith Translation — Sacred Texts)](https://sacred-texts.com/book/the-rig-veda) — Complete 10-*maṇḍala* English translation of the *Ṛgveda* (`ऋग्वेदः`) cross-linked with Sanskrit text. `[IAST]`
